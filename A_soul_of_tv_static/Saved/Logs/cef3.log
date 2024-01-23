@@ -1,8 +1,2 @@
-[0118/202725.824:ERROR:os_crypt_win.cc(93)] Failed to decrypt: Ключ не может быть использован в указанном состоянии. (0x8009000B)
-[0118/202727.590:ERROR:backend_impl.cc(1041)] Critical error found -8
-[0118/202727.590:WARNING:storage_block-inl.h(146)] Failed data load.
-[0118/202727.590:WARNING:storage_block-inl.h(146)] Failed data load.
-[0118/202727.590:ERROR:entry_impl.cc(1075)] No file for c10300ce
-[0118/202727.591:WARNING:storage_block-inl.h(146)] Failed data load.
-[0118/202753.641:WARNING:value_store_frontend.cc(45)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[0118/202926.058:ERROR:gpu_init.cc(426)] Passthrough is not supported, GL is disabled
+[0123/194205.453:WARNING:value_store_frontend.cc(45)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[0123/194351.639:ERROR:gpu_init.cc(426)] Passthrough is not supported, GL is disabled
