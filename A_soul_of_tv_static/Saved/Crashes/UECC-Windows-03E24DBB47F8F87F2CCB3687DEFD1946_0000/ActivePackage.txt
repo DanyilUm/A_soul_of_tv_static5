@@ -1,0 +1,1 @@
+/Game/Soul_of_tv/Models/Remote_Controller/TEX_DefaultMaterial_Base_Color
